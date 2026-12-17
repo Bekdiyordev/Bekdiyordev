@@ -8,7 +8,7 @@
 
 <picture><img src="./neon-technologies.png" alt="Kotlin · Jetpack Compose · Swift · Figma · App Store · Play Console · Unity · Godot" width="1024"></picture>
 
-<picture><img src="./neon-ai-toolkit.png" alt="AI Toolkit: Codex, Claude and Gemini" width="1024"></picture>
+<picture><img src="./neon-ai-uses.png" alt="AI Toolkit. Codex: Coding, 3D modeling, computer use and general use. Claude: Coding, code review and video generation. Gemini: Coding and code review." width="1024"></picture>
 
 <p><strong>Projects</strong></p>
 
