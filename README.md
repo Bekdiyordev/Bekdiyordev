@@ -4,7 +4,7 @@
 <div><picture><img src="./neon-top-chip-left.png" alt="" width="3.7072%" align="top"></picture><picture><img src="./neon-top-android.png" alt="Android" width="7.9998%" align="top"></picture><picture><img src="./neon-top-ios.png" alt="iOS" width="4.8779%" align="top"></picture><picture><img src="./neon-top-tv.png" alt="TV" width="5.7560%" align="top"></picture><picture><img src="./neon-top-webos.png" alt="webOS" width="7.6096%" align="top"></picture><picture><img src="./neon-top-chip-right.png" alt="" width="69.9495%" align="top"></picture></div>
 <div><picture><img src="./neon-top-contact-left.png" alt="" width="3.7072%" align="top"></picture><a href="mailto:abekdiyor@gmail.com"><img src="./neon-top-email.png" alt="Email" width="4.6828%" align="top"></a><a href="https://t.me/bekdiyor04"><img src="./neon-top-telegram.png" alt="Telegram" width="4.5853%" align="top"></a><a href="https://www.linkedin.com/in/bekdiyor-abdusharipov"><img src="./neon-top-linkedin.png" alt="LinkedIn" width="4.5853%" align="top"></a><a href="https://www.instagram.com/bekdiyor04/"><img src="./neon-top-instagram.png" alt="Instagram @bekdiyor04" width="4.5853%" align="top"></a><picture><img src="./neon-top-contact-right.png" alt="" width="77.7542%" align="top"></picture></div>
 
-<p><strong>Technologies</strong></p>
+<p><br><strong>Technologies</strong></p>
 
 <picture><img src="./neon-technologies.png" alt="Kotlin · Jetpack Compose · Swift · Figma · App Store · Play Console · Unity · Godot" width="1024"></picture>
 
@@ -18,6 +18,6 @@
 <div><a href="https://play.google.com/store/apps/details?id=me.ruyeo.drivermegataxi"><img src="./selected-driver-play.png" alt="MegaGo Driver on Google Play" width="13.8533%" align="top"></a><a href="https://apps.apple.com/us/app/mega-go-driver/id6503892647"><img src="./selected-driver-apple.png" alt="MegaGo Driver on the App Store" width="12.0973%" align="top"></a><a href="https://play.google.com/store/apps/details?id=uz.megasoft.foodly"><img src="./selected-foodly-play.png" alt="Foodly on Google Play" width="23.9994%" align="top"></a><a href="https://play.google.com/store/apps/details?id=uz.megasoft.mega_navigator"><img src="./selected-navigator-play.png" alt="Mega Navigator on Google Play" width="24.0970%" align="top"></a><a href="https://play.google.com/store/apps/details?id=uz.megasoft.megacity"><img src="./selected-megacity-play.png" alt="Megacity on Google Play" width="25.8530%" align="top"></a></div>
 <div><picture><img src="./selected-bottom.png" alt="" width="99.9000%" align="top"></picture></div>
 
-<sub>Android robot adapted from work by Google, used under CC BY 3.0 (creativecommons.org/licenses/by/3.0/). Download figures reflect public Google Play milestones.</sub>
+<!-- Artwork attribution: Android robot adapted from work by Google under CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. -->
 
 <picture><img src="https://komarev.com/ghpvc/?username=Bekdiyordev&amp;style=pixel" alt="" width="1" height="1"></picture>
