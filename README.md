@@ -1,13 +1,7 @@
-<img src="./neon-header.png" alt="Bekdiyor Abdusharipov — Mobile Developer" width="1024">
-
-<p><img align="right" src="https://komarev.com/ghpvc/?username=Bekdiyordev&amp;label=Profile%20views&amp;color=38446e&amp;style=flat" alt="Profile views"><a href="#platforms"><img src="./neon-android-chip.png" alt="Android" width="74"></a> <a href="#platforms"><img src="./neon-ios-chip.png" alt="iOS" width="41"></a> <a href="#platforms"><img src="./neon-tv-chip.png" alt="TV" width="45"></a></p>
-
-<table><tr>
-<td><a href="mailto:abekdiyor@gmail.com"><img src="./neon-email.png" alt="Email" width="38"></a></td>
-<td><a href="https://t.me/bekdiyor04"><img src="./neon-telegram.png" alt="Telegram" width="38"></a></td>
-<td><a href="https://www.linkedin.com/in/bekdiyor-abdusharipov"><img src="./neon-linkedin.png" alt="LinkedIn" width="38"></a></td>
-<td><details><summary><img src="./neon-phone.png" alt="Phone" width="38"></summary>+998 99 500 61 23</details></td>
-</tr></table>
+<div><img src="./neon-hero-top.png" alt="Bekdiyor Abdusharipov — Mobile Developer" width="99.9000%" align="middle"></div>
+<div><img src="./neon-hero-chips-pad.png" alt="" width="3.7072%" align="middle"><a href="#platforms"><img src="./neon-hero-android.png" alt="Android" width="7.9998%" align="middle"></a><a href="#platforms"><img src="./neon-hero-ios.png" alt="iOS" width="4.8779%" align="middle"></a><a href="#platforms"><img src="./neon-hero-tv.png" alt="TV" width="5.9511%" align="middle"></a><img src="./neon-hero-chips-rest.png" alt="" width="77.3640%" align="middle"></div>
+<div><img src="./neon-hero-contacts-pad.png" alt="" width="3.7072%" align="middle"><a href="mailto:abekdiyor@gmail.com"><img src="./neon-hero-email.png" alt="Email" width="4.6828%" align="middle"></a><a href="https://t.me/bekdiyor04"><img src="./neon-hero-telegram.png" alt="Telegram" width="4.5853%" align="middle"></a><a href="https://www.linkedin.com/in/bekdiyor-abdusharipov"><img src="./neon-hero-linkedin.png" alt="LinkedIn" width="4.5853%" align="middle"></a><a href="https://raw.githubusercontent.com/Bekdiyordev/Bekdiyordev/main/bekdiyor-contact.vcf"><img src="./neon-hero-phone.png" alt="Phone +998 99 500 61 23" width="4.5853%" align="middle"></a><img src="./neon-hero-contacts-rest.png" alt="" width="77.7542%" align="middle"></div>
+<div><img src="./neon-hero-views-pad.png" alt="" width="81.9492%" align="middle"><img src="https://komarev.com/ghpvc/?username=Bekdiyordev&amp;label=Profile%20views&amp;color=38446e&amp;style=flat-square" alt="Profile views" width="15.0240%" align="middle"><img src="./neon-hero-views-edge.png" alt="" width="2.9268%" align="middle"></div>
 
 ## Platforms
 
